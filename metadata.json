@@ -1,0 +1,5 @@
+{
+  "name": "VTRenamer-NOVO",
+  "description": "Uma ferramenta inteligente para renomear PDFs de logística extraindo automaticamente o Número da Viagem usando IA.",
+  "requestFramePermissions": []
+}
